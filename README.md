@@ -19,17 +19,6 @@ adb install -r WakeAlert-v0.9.0.apk
 
 ---
 
-## Security Check / Проверка безопасности
-- **VirusTotal:** [https://www.virustotal.com/gui/file/0e115078fc8349f04767cf5519d9c607f9de8599cfcdc81ad1a3ef6c15c59a31?nocache=1](https://www.virustotal.com/gui/file/0e115078fc8349f04767cf5519d9c607f9de8599cfcdc81ad1a3ef6c15c59a31?nocache=1)
-- **SHA-256:** `0E115078FC8349F04767CF5519D9C607F9DE8599CFCDC81AD1A3EF6C15C59A31`
-
-## Support / Поддержка
-- **Email:** wakealert.help@gmail.com
-- **Telegram:** @wakealert
-
-
-
-
 # WakeAlert v0.9.0 (Android) — Русский
 
 - Будильник с сиреной, пробивающей беззвучный режим и DND
